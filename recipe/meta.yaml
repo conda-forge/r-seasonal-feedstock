@@ -4,7 +4,7 @@
 
 package:
   name: r-seasonal
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 8412e1fae62b3f619dfa0f0a15f3680fcb17455ce00510bb90f723d817d07174
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
